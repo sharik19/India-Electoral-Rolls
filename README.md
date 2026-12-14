@@ -1,13 +1,13 @@
-### India's Electoral Rolls (2024–25), SIR Rolls & Deleted Voter Records (2025–26)
+### India Voter List Data: Electoral Rolls (2024–25), SIR Rolls & SIR Deleted Voter Records (ASDD Lists, 2025–26)
 
 ------------------------------------------------------------------------
 
-This repository contains the documentation for the parsed and analyzable voter records available via [Harvard Dataverse](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/YNEY6G). It looks less like a repository at the moment. In the future, I will update this repository with the scripts used for downloading the rolls and subsequent text extraction using Surya-OCR. You can request access to this dataset using the following [Google Form](https://forms.gle/nsZqvkBTYyzyRmm66). Before using the dataset, I strongly recommend carefully reading the documentation (including the codebook) available [here](https://github.com/sharik19/India-Electoral-Rolls/blob/main/Documentation_India_Electoral_Rolls_SL.pdf). It will make your job easier and save me from answering issues already covered in the documentation.
+This repository contains the documentation for the parsed and analyzable voter records available via [Harvard Dataverse](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/YNEY6G) (DOI: [10.7910/DVN/YNEY6G](https://doi.org/10.7910/DVN/YNEY6G)). It looks less like a repository at the moment. In the future, I will update this repository with the scripts used for downloading the rolls and subsequent text extraction using Surya-OCR. You can request access to this dataset using the following [Google Form](https://forms.gle/nsZqvkBTYyzyRmm66). Before using the dataset, I strongly recommend carefully reading the documentation (including the codebook) available [here](https://github.com/sharik19/India-Electoral-Rolls/blob/main/Documentation_India_Electoral_Rolls_SL.pdf). It will make your job easier and save me from answering issues already covered in the documentation.
 
 I have now released parsed, analyzable files for the electoral rolls of 10 states and Delhi, the SIR rolls of Uttar Pradesh, Karnataka and Gujarat, and deleted voters' records (ASDD lists) from the SIR draft stage of five of them. I plan on regularly updating the dataset with voter records from more states, depending on resource availability.
 
 If you use this dataset, please cite it appropriately. A suggested format is:\
-**Sharik Laliwala. 2026. "India's Electoral Rolls (2024–25), SIR Rolls & Deleted Voter Records (2025–26)." Harvard Dataverse.** **DOI: <https://doi.org/10.7910/DVN/YNEY6G>.**
+**Sharik Laliwala. 2026. "India Voter List Data: Electoral Rolls (2024–25), SIR Rolls & SIR Deleted Voter Records (ASDD Lists, 2025–26)." Harvard Dataverse.** **DOI: <https://doi.org/10.7910/DVN/YNEY6G>.**
 
 Although it is already stated in the Google Form, I am reiterating two critical points here:
 
